@@ -8,7 +8,7 @@
     "devDependencies": {
         "@vitejs/plugin-vue": "6.1.1",
         "typescript": "npm:@typescript/typescript6@6.0.2",
-        "vite": "8.4.1",
+        "vite": "8.4.2",
         "vue-tsc": "3.4.1"
     },
     "scripts": {
