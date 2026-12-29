@@ -270,14 +270,14 @@ importers:
         version: 3.5.0
     devDependencies:
       '@stryker-mutator/core':
-        specifier: 10.2.0
-        version: 10.2.0
+        specifier: 10.3.0
+        version: 10.3.0
       '@stryker-mutator/typescript-checker':
-        specifier: 10.2.0
-        version: 10.2.0(@stryker-mutator/core@10.2.0)(@typescript/typescript6@6.0.2)
+        specifier: 10.3.0
+        version: 10.3.0(@stryker-mutator/core@10.3.0)(@typescript/typescript6@6.0.2)
       '@stryker-mutator/vitest-runner':
-        specifier: 10.2.0
-        version: 10.2.0(@stryker-mutator/core@10.2.0)(vitest@5.1.2)
+        specifier: 10.3.0
+        version: 10.3.0(@stryker-mutator/core@10.3.0)(vitest@5.1.2)
       '@typescript/native':
         specifier: npm:typescript@7.0.2
         version: typescript@7.0.2
@@ -1921,34 +1921,34 @@ packages:
   '@speed-highlight/core@1.2.17':
     resolution: {integrity: sha512-Z92FwKpCtfaW1V0jTU/fh3QzYEZN8wDwrzRIBoADCJfn4mJCNcJN/XegifX7BDrQ8/h9Xh/JnbyMchL0FqXrkg==}
 
-  '@stryker-mutator/api@10.2.0':
-    resolution: {integrity: sha512-Yx2Ypy24tOrs2zbsAf0YZ2IzXliZLa9ujZvUSi/66u2SqwZaLz9mwD9vKMm2RaOWESqvz06af/uDPYHpTN694w==}
+  '@stryker-mutator/api@10.3.0':
+    resolution: {integrity: sha512-dg/DaObhuzb8HFpmyio5tQ1eNHGoBm7HLbgkAXV8NfMfEQNTaP88IB1LscYSR95goqBhk044YDtWhAF6rnfuaQ==}
     engines: {node: '>=22.0.0'}
 
-  '@stryker-mutator/core@10.2.0':
-    resolution: {integrity: sha512-FvvSY6v7E8fDAJVpKy1AToK/gDP7NHV1hihkNoBhpbg9+mXfx/dgMz7jXo9CUQCk2Kc5cm4CKR4MpXCGJPvMXA==}
+  '@stryker-mutator/core@10.3.0':
+    resolution: {integrity: sha512-VTr3ivrttKbzHzvoHTeUM1uwIUqtEicct/znb6SL/ufAT5IWBUDIC0xHYSNBeak0j7fmR3FZo8qX5sHrDHu0oQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@stryker-mutator/instrumenter@10.2.0':
-    resolution: {integrity: sha512-GA2efjjrPL+Yh42ZJhP9Zo6vCLI9YHtY8tZEPs+4oBrL+wNu1ZA41gsl63o6FImDaBjUELMbIj7SM9haXPANXw==}
+  '@stryker-mutator/instrumenter@10.3.0':
+    resolution: {integrity: sha512-PVCZCXF+jqbXQ7MWd3Xnw64kwMDOHTR7MI+9lhkmIDpe7l4xTBmguu+SVvIN87mXELt91PSjklV0OzF8ogI6Rg==}
     engines: {node: '>=22.0.0'}
 
-  '@stryker-mutator/typescript-checker@10.2.0':
-    resolution: {integrity: sha512-/RWgSGpZo1GdsQUltNLcHx3dicAFQ5hrx6uhHqQGkUvGPlm6tSk9TU6H3RjPRwL4VEFdvXGxVpU61Y71F8+KKA==}
-    engines: {node: '>=22.0.0'}
-    peerDependencies:
-      '@stryker-mutator/core': 10.2.0
-      typescript: '>=3.6'
-
-  '@stryker-mutator/util@10.2.0':
-    resolution: {integrity: sha512-qO4brQ7IlXiQSBSh6hF9NRdNJ9jwBI4dX5+QS4Qq5DhXoMcW/2GWcEBMWHlEUzw4lcIR/lr7H4+8XQikymaOsg==}
-
-  '@stryker-mutator/vitest-runner@10.2.0':
-    resolution: {integrity: sha512-SXQjy/nezu9W2bn6DszXuU6JMQYBLHs2w2l5T+JEkWjXyjYnkTPwqmGTuo6iyBNdfMxIEU3L4mLhiRzZpBmGLQ==}
+  '@stryker-mutator/typescript-checker@10.3.0':
+    resolution: {integrity: sha512-K3PVam8QXVNYd+ybdriInJVpMhOSDkLWU7s9jGIBSXsQmXLl4CM4z22mWeDA/wCX+KTjq2cxofl1iRzNfR97/g==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@stryker-mutator/core': 10.2.0
+      '@stryker-mutator/core': 10.3.0
+      typescript: '>=3.6.0 <7.0.0 || >=7.1.0'
+
+  '@stryker-mutator/util@10.3.0':
+    resolution: {integrity: sha512-zZyMORBLfPj254d5RUN4ACTboNA4MYK7RxPQJlA9DsuqtFYlizsg6t7fTKrApgohptxM9TAXTPpx8SsQErjiCg==}
+
+  '@stryker-mutator/vitest-runner@10.3.0':
+    resolution: {integrity: sha512-ehyTHTfWRqvBTIZexfzt7pM8IyyWGiGRWOiBu3tJ7IF0YkoXX7SxOWQYX54ySbIHrONeYf+U2t4OBD7HJt89sA==}
+    engines: {node: '>=22.0.0'}
+    peerDependencies:
+      '@stryker-mutator/core': 10.3.0
       vitest: '>=2.0.0'
 
   '@turbo/darwin-64@2.11.17':
@@ -6836,19 +6836,19 @@ snapshots:
 
   '@speed-highlight/core@1.2.17': {}
 
-  '@stryker-mutator/api@10.2.0':
+  '@stryker-mutator/api@10.3.0':
     dependencies:
       mutation-testing-metrics: 3.8.4
       mutation-testing-report-schema: 3.8.4
       tslib: 2.8.1
       typed-inject: 5.0.0
 
-  '@stryker-mutator/core@10.2.0':
+  '@stryker-mutator/core@10.3.0':
     dependencies:
       '@inquirer/prompts': 8.5.2
-      '@stryker-mutator/api': 10.2.0
-      '@stryker-mutator/instrumenter': 10.2.0
-      '@stryker-mutator/util': 10.2.0
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/instrumenter': 10.3.0
+      '@stryker-mutator/util': 10.3.0
       ajv: 8.20.0
       chalk: 5.6.2
       commander: 14.0.3
@@ -6875,7 +6875,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@stryker-mutator/instrumenter@10.2.0':
+  '@stryker-mutator/instrumenter@10.3.0':
     dependencies:
       '@babel/core': 8.0.1
       '@babel/generator': 8.0.0
@@ -6885,28 +6885,28 @@ snapshots:
       '@babel/preset-react': 8.0.1(@babel/core@8.0.1)
       '@babel/preset-typescript': 8.0.1(@babel/core@8.0.1)
       '@babel/traverse': 8.0.4
-      '@stryker-mutator/api': 10.2.0
-      '@stryker-mutator/util': 10.2.0
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/util': 10.3.0
       angular-html-parser: 10.11.0
       semver: 7.8.6
       tslib: 2.8.1
       weapon-regex: 2.0.4
 
-  '@stryker-mutator/typescript-checker@10.2.0(@stryker-mutator/core@10.2.0)(@typescript/typescript6@6.0.2)':
+  '@stryker-mutator/typescript-checker@10.3.0(@stryker-mutator/core@10.3.0)(@typescript/typescript6@6.0.2)':
     dependencies:
-      '@stryker-mutator/api': 10.2.0
-      '@stryker-mutator/core': 10.2.0
-      '@stryker-mutator/util': 10.2.0
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/core': 10.3.0
+      '@stryker-mutator/util': 10.3.0
       semver: 7.8.6
       typescript: '@typescript/typescript6@6.0.2'
 
-  '@stryker-mutator/util@10.2.0': {}
+  '@stryker-mutator/util@10.3.0': {}
 
-  '@stryker-mutator/vitest-runner@10.2.0(@stryker-mutator/core@10.2.0)(vitest@5.1.2)':
+  '@stryker-mutator/vitest-runner@10.3.0(@stryker-mutator/core@10.3.0)(vitest@5.1.2)':
     dependencies:
-      '@stryker-mutator/api': 10.2.0
-      '@stryker-mutator/core': 10.2.0
-      '@stryker-mutator/util': 10.2.0
+      '@stryker-mutator/api': 10.3.0
+      '@stryker-mutator/core': 10.3.0
+      '@stryker-mutator/util': 10.3.0
       semver: 7.8.6
       tslib: 2.8.1
       vitest: 5.1.2(@vitest/coverage-v8@5.1.2)(jsdom@31.3.0)(vite@8.4.6)
